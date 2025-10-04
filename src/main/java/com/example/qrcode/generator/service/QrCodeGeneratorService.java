@@ -22,6 +22,7 @@ public class QrCodeGeneratorService {
         this.storage = storage;
     }
 
+
     public QrCodeGeneratorResponse generateAndUploadQrCode(String text) throws WriterException, IOException {
 
         QRCodeWriter qrCodeWriter = new QRCodeWriter();
